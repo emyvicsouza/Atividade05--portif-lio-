@@ -1,0 +1,163 @@
+.contact-section {
+  padding: 100px 10%;
+  background-color: #0d0d0f;
+  position: relative;
+}
+
+.contact-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(180, 130, 255, 0.3), transparent);
+}
+
+.contact-inner {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.contact-left {
+  flex: 1;
+  min-width: 260px;
+}
+
+.contact-pre {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: #b482ff;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.contact-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: #e8e0f0;
+  margin-bottom: 20px;
+}
+
+.highlight-c {
+  color: #b482ff;
+  font-style: italic;
+}
+
+.contact-text {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.82rem;
+  color: #7a6a90;
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+.contact-social {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.social-link {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  color: #a899c0;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 0.06em;
+  transition: color 0.3s;
+}
+
+.social-link:hover {
+  color: #b482ff;
+}
+
+.social-icon {
+  font-size: 1rem;
+  color: #b482ff;
+}
+
+/* Form */
+.contact-right {
+  flex: 1.2;
+  min-width: 300px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #b482ff;
+  letter-spacing: 0.1em;
+}
+
+.field-input {
+  background: #111116;
+  border: 1px solid rgba(180, 130, 255, 0.15);
+  border-radius: 2px;
+  padding: 12px 16px;
+  color: #e8e0f0;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.82rem;
+  outline: none;
+  transition: border-color 0.3s;
+  resize: none;
+}
+
+.field-input::placeholder {
+  color: #3d3050;
+}
+
+.field-input:focus {
+  border-color: rgba(180, 130, 255, 0.5);
+  background: #13101a;
+}
+
+.field-textarea {
+  line-height: 1.6;
+}
+
+.send-btn {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  background: #b482ff;
+  color: #0d0d0f;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  align-self: flex-start;
+}
+
+.send-btn:hover {
+  background: #c99aff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .contact-inner {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .contact-title {
+    font-size: 2.5rem;
+  }
+}

@@ -1,0 +1,207 @@
+.about-section {
+  padding: 100px 10%;
+  background-color: #0d0d0f;
+  position: relative;
+}
+
+.about-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(180, 130, 255, 0.3), transparent);
+}
+
+.about-header {
+  margin-bottom: 60px;
+}
+
+.about-pre {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: #b482ff;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.about-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: #e8e0f0;
+}
+
+.highlight {
+  color: #b482ff;
+  font-style: italic;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+}
+
+.about-card {
+  background: #111116;
+  border: 1px solid rgba(180, 130, 255, 0.12);
+  border-radius: 4px;
+  padding: 30px;
+  transition: border-color 0.3s;
+}
+
+.about-card:hover {
+  border-color: rgba(180, 130, 255, 0.3);
+}
+
+.bio-card {
+  grid-row: span 2;
+}
+
+.card-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #b482ff;
+  letter-spacing: 0.1em;
+  margin-bottom: 18px;
+}
+
+.about-bio {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.85rem;
+  color: #a899c0;
+  line-height: 1.8;
+}
+
+.about-bio strong {
+  color: #c4b0e0;
+}
+
+.music-tags {
+  margin-top: 24px;
+}
+
+.tag-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #5a4a72;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.music-chip {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #b482ff;
+  border: 1px solid rgba(180, 130, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: rgba(180, 130, 255, 0.06);
+  letter-spacing: 0.04em;
+}
+
+/* Interesses */
+.interests-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.interest-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: rgba(180, 130, 255, 0.04);
+  border: 1px solid rgba(180, 130, 255, 0.08);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.interest-item:hover {
+  background: rgba(180, 130, 255, 0.1);
+  border-color: rgba(180, 130, 255, 0.25);
+}
+
+.interest-icon {
+  font-size: 1.1rem;
+}
+
+.interest-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  color: #a899c0;
+  letter-spacing: 0.04em;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.skill-row {}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.skill-name {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: #c4b0e0;
+  letter-spacing: 0.05em;
+}
+
+.skill-pct {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #5a4a72;
+}
+
+.skill-bar {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7a3fbf, #b482ff);
+  border-radius: 2px;
+  transition: width 1s ease;
+}
+
+.about-note {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #5a4a72;
+  margin-top: 20px;
+  text-align: center;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .bio-card {
+    grid-row: span 1;
+  }
+  .about-title {
+    font-size: 2.5rem;
+  }
+}
